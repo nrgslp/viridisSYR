@@ -1,3 +1,7 @@
+# viridisSYR 0.2.1
+
+* **Corrected Syracuse orange** from `#F76700` to the official `#F76900`. The scale still passes exactly through it at 0.689; `syr.map` was rebuilt (neighbouring colours shift by less than a just-noticeable difference). `syr_keys()`, `syr_su()` and the docs now report `#F76900`.
+
 # viridisSYR 0.2.0
 
 * **New default scale.** The scale now runs from Syracuse navy (`#000E54`) at 0 through the viridis plasma start

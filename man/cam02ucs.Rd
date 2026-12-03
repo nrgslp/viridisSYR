@@ -32,7 +32,7 @@ implementation; see the `compare-with-plasma` vignette for sanity checks
 (black is J' = 0, white is J' = 100, and viridis comes out nearly uniform).
 }
 \examples{
-cam02ucs(c("black", "white", "#000E54", "#F76700"))
+cam02ucs(c("black", "white", "#000E54", "#F76900"))
 }
 \references{
 Luo, M. R., Cui, G., & Li, C. (2006). Uniform colour spaces based on the

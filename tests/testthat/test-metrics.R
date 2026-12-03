@@ -19,9 +19,9 @@ test_that("viridis comes out nearly uniform and lightness-ordered, as designed",
 })
 
 test_that("delta_e is a distance", {
-  expect_equal(delta_e("#F76700", "#F76700"), 0)
-  expect_gt(delta_e("#000E54", "#F76700"), 20)
-  expect_equal(delta_e("#000E54", "#F76700"), delta_e("#F76700", "#000E54"))
+  expect_equal(delta_e("#F76900", "#F76900"), 0)
+  expect_gt(delta_e("#000E54", "#F76900"), 20)
+  expect_equal(delta_e("#000E54", "#F76900"), delta_e("#F76900", "#000E54"))
 })
 
 test_that("syr_compare and syr_plasma_keys return the documented shapes", {

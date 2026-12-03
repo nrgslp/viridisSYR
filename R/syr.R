@@ -3,7 +3,7 @@
 #' `syr()` returns `n` colours from the viridisSYR scale: Syracuse University
 #' navy (`#000E54`) at position 0, the first colour of viridis 'plasma'
 #' (`#0D0887`) at 0.05, the plasma purple (`#7E03A8`) at 0.2875, Syracuse
-#' University orange (`#F76700`) at 0.689, and the plasma yellow (`#F0F921`) at
+#' University orange (`#F76900`) at 0.689, and the plasma yellow (`#F0F921`) at
 #' 1, with smooth transitions between them (see [syr_build()]). The interface
 #' follows [viridisLite::viridis()].
 #'
@@ -93,7 +93,7 @@ syr_keys <- function() {
 #' The Syracuse University colours, retrieved from the scale
 #'
 #' Returns the two Syracuse University brand colours as they appear on the
-#' viridisSYR scale. They are exactly `#000E54` (navy) and `#F76700` (orange).
+#' viridisSYR scale. They are exactly `#000E54` (navy) and `#F76900` (orange).
 #'
 #' @param which Which colour(s): `"navy"`, `"orange"`, or both (default).
 #' @return A named character vector of hex colours.
@@ -141,7 +141,7 @@ syr_value_at <- function(key, limits = c(0, 1), begin = 0, end = 1, direction = 
 # ---- construction -----------------------------------------------------------------------
 
 .syr <- list(
-  navy = "#000E54", orange = "#F76700",
+  navy = "#000E54", orange = "#F76900",
   start_at = 0.05,         # plasma's first colour (#0D0887); the navy-to-plasma lead-in takes 0 to 0.05
   plasma_orange = 0.673,   # position on the plasma scale where plasma is closest to Syracuse orange
   purple_at = 0.2875,      # plasma(5)[2], #7E03A8 = start_at + (1 - start_at) * 0.25

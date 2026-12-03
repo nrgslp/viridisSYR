@@ -25,7 +25,7 @@ A character vector of hex colours.
 `syr()` returns `n` colours from the viridisSYR scale: Syracuse University
 navy (`#000E54`) at position 0, the first colour of viridis 'plasma'
 (`#0D0887`) at 0.05, the plasma purple (`#7E03A8`) at 0.2875, Syracuse
-University orange (`#F76700`) at 0.689, and the plasma yellow (`#F0F921`) at
+University orange (`#F76900`) at 0.689, and the plasma yellow (`#F0F921`) at
 1, with smooth transitions between them (see [syr_build()]). The interface
 follows [viridisLite::viridis()].
 }

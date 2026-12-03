@@ -31,7 +31,7 @@
 #' Smith, N., & van der Walt, S. (2015). *A better default colormap for
 #' Matplotlib* [Conference presentation]. SciPy 2015, Austin, TX.
 #' @examples
-#' cam02ucs(c("black", "white", "#000E54", "#F76700"))
+#' cam02ucs(c("black", "white", "#000E54", "#F76900"))
 #' @export
 cam02ucs <- function(col) {
   rgb <- t(grDevices::col2rgb(col)) / 255
@@ -99,7 +99,7 @@ cam02ucs <- function(col) {
 #' @param col1,col2 Colours, recycled to a common length.
 #' @return A numeric vector of \eqn{\Delta E'} values.
 #' @examples
-#' delta_e("#000E54", "#F76700")
+#' delta_e("#000E54", "#F76900")
 #' @export
 delta_e <- function(col1, col2) {
   n <- max(length(col1), length(col2))
