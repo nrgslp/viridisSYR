@@ -2,9 +2,9 @@ test_that("the five key colours are exact and at the documented positions", {
   k <- syr_keys()
   expect_equal(k$key, c("su_navy", "viridis_start", "viridis_purple", "su_orange", "viridis_yellow"))
   expect_equal(k$position, c(0, 0.05, 0.2875, 0.689, 1))
-  expect_equal(k$hex, c("#000E54", "#0D0887", "#7E03A8", "#F76700", "#F0F921"))
-  expect_equal(syr_su(), c(navy = "#000E54", orange = "#F76700"))
-  expect_equal(syr_su("orange"), c(orange = "#F76700"))
+  expect_equal(k$hex, c("#000E54", "#0D0887", "#7E03A8", "#F76900", "#F0F921"))
+  expect_equal(syr_su(), c(navy = "#000E54", orange = "#F76900"))
+  expect_equal(syr_su("orange"), c(orange = "#F76900"))
 })
 
 test_that("the plasma start, purple and yellow keys are the viridis plasma colours", {
@@ -36,7 +36,7 @@ test_that("syr() behaves like viridis()", {
 test_that("syr_value_at returns the data value drawn in a key colour", {
   v <- syr_value_at(c("su_navy", "su_orange"), limits = c(0, 100))
   expect_equal(unname(v), c(0, 68.9))
-  expect_equal(syr_at(unname(v) / 100)[2], "#F76700")
+  expect_equal(syr_at(unname(v) / 100)[2], "#F76900")
   # reversed scale: orange is at 1 - 0.689 of the way
   expect_equal(unname(syr_value_at("su_orange", c(0, 1), direction = -1)), 1 - 0.689)
   expect_equal(unname(syr_value_at("viridis_start", c(0, 1))), 0.05)

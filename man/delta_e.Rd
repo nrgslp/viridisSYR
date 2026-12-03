@@ -17,5 +17,5 @@ Euclidean distance \eqn{\Delta E'} between pairs of colours in CAM02-UCS
 (see [cam02ucs()]).
 }
 \examples{
-delta_e("#000E54", "#F76700")
+delta_e("#000E54", "#F76900")
 }

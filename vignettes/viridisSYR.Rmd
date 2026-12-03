@@ -80,7 +80,7 @@ ggplot(d, aes(x, y, fill = score)) +
   coord_equal(expand = FALSE) + labs(fill = "Score") + theme_minimal(base_size = 11)
 ```
 
-Check that the tiles at that value really are `#F76700`:
+Check that the tiles at that value really are `#F76900`:
 
 ```{r check}
 b <- ggplot_build(ggplot(data.frame(v = c(0, orange_value, 100), y = 1), aes(v, y, fill = v)) +
